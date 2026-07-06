@@ -1,0 +1,10 @@
+[Desktop Entry]
+Name=Touyube
+Comment=YouTube video and audio downloader
+Exec=/opt/Touyube/touyube
+Icon=touyube
+Terminal=false
+Type=Application
+Categories=AudioVideo;Utility;
+StartupWMClass=Touyube
+MimeType=x-scheme-handler/youtube;x-scheme-handler/youtu.be;
