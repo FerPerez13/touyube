@@ -1,4 +1,4 @@
-publish: never
+publish: null
 
 appId: com.touyube.app
 productName: Touyube
